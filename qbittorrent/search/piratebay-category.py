@@ -38,8 +38,7 @@ class thepiratebay(object):
 		],
 		'games':
 		[
-			400,	# Games
-			504		# Porn > Games
+			400		# Games
 		],
 		'movies':
 		[
@@ -57,8 +56,7 @@ class thepiratebay(object):
 		'pictures':
 		[
 			603,	# Other > Pictures
-			604,	# Other > Covers
-			503		# Porn > Pictures
+			604 	# Other > Covers
 		],
 		'software':	# but not games
 		[
